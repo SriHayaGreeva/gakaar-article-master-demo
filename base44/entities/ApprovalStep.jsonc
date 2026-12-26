@@ -1,0 +1,53 @@
+{
+  "name": "ApprovalStep",
+  "type": "object",
+  "properties": {
+    "request_id": {
+      "type": "string",
+      "description": "Reference to the parent Request record ID"
+    },
+    "level": {
+      "type": "number",
+      "description": "Approval level (1-4)"
+    },
+    "action": {
+      "type": "string",
+      "enum": [
+        "approved",
+        "rejected",
+        "sent_back"
+      ],
+      "description": "Action taken at this level"
+    },
+    "actor_name": {
+      "type": "string",
+      "description": "Name of the approver"
+    },
+    "actor_email": {
+      "type": "string",
+      "description": "Email of the approver"
+    },
+    "actor_role": {
+      "type": "string",
+      "description": "Role of the approver"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Approval/rejection/clarification notes"
+    },
+    "rejection_code": {
+      "type": "string",
+      "description": "SAP Reason Code for rejection (e.g. ERR01, ERR02)"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the action was taken"
+    }
+  },
+  "required": [
+    "request_id",
+    "level",
+    "action"
+  ]
+}

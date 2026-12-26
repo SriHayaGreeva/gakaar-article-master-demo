@@ -1,0 +1,53 @@
+{
+  "name": "PriceApprovalStep",
+  "type": "object",
+  "properties": {
+    "request_id": {
+      "type": "string",
+      "description": "FK to PriceUpdateRequest.id"
+    },
+    "request_type": {
+      "type": "string",
+      "enum": [
+        "price",
+        "promotion"
+      ]
+    },
+    "level": {
+      "type": "number",
+      "description": "0=resubmit, 1=SM/DSM, 2=HO-L1, 3=HO-L2, 4=HO-L3(promo)"
+    },
+    "action": {
+      "type": "string",
+      "enum": [
+        "approved",
+        "rejected",
+        "sent_back"
+      ]
+    },
+    "actor_name": {
+      "type": "string"
+    },
+    "actor_email": {
+      "type": "string"
+    },
+    "actor_role": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "rejection_code": {
+      "type": "string"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "request_id",
+    "level",
+    "action"
+  ]
+}

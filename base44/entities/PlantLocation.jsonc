@@ -1,0 +1,30 @@
+{
+  "name": "PlantLocation",
+  "type": "object",
+  "properties": {
+    "plant_code": {
+      "type": "string",
+      "description": "SAP Plant code (4 chars, e.g. WZ01)"
+    },
+    "plant_name": {
+      "type": "string",
+      "description": "Plant display name"
+    },
+    "storage_location": {
+      "type": "string",
+      "description": "Storage location code (4 chars, e.g. ST01)"
+    },
+    "storage_location_name": {
+      "type": "string",
+      "description": "Storage location description"
+    },
+    "active": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "required": [
+    "plant_code",
+    "storage_location"
+  ]
+}

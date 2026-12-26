@@ -1,0 +1,82 @@
+{
+  "name": "EcomPriceRequest",
+  "type": "object",
+  "properties": {
+    "request_id": {
+      "type": "string",
+      "description": "e.g. ECP-2026-00001"
+    },
+    "title": {
+      "type": "string"
+    },
+    "justification": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "submitted",
+        "l1_review",
+        "l2_review",
+        "approved",
+        "rejected",
+        "sent_back",
+        "cancelled",
+        "reversal_pending",
+        "reversal_approved"
+      ],
+      "default": "draft"
+    },
+    "request_type": {
+      "type": "string",
+      "enum": [
+        "price_update",
+        "reversal"
+      ],
+      "default": "price_update"
+    },
+    "original_request_id": {
+      "type": "string",
+      "description": "For reversal requests"
+    },
+    "version": {
+      "type": "number",
+      "default": 1
+    },
+    "platform": {
+      "type": "string",
+      "description": "e.g. Website, App, Marketplace"
+    },
+    "line_items": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      },
+      "description": "Array of {article_number, description, uom, current_price, proposed_price, platform, reason}"
+    },
+    "attachments": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "submitted_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "completed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "requestor_name": {
+      "type": "string"
+    },
+    "requestor_email": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "title"
+  ]
+}

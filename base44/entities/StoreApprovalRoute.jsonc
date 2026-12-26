@@ -1,0 +1,53 @@
+{
+  "name": "StoreApprovalRoute",
+  "type": "object",
+  "properties": {
+    "plant_code": {
+      "type": "string",
+      "description": "SAP Plant code this routing applies to (e.g. ST01)"
+    },
+    "plant_name": {
+      "type": "string",
+      "description": "Store/plant display name"
+    },
+    "l1_approver_email": {
+      "type": "string",
+      "description": "L1 Area Manager email"
+    },
+    "l1_approver_name": {
+      "type": "string",
+      "description": "L1 Area Manager name"
+    },
+    "l2_approver_email": {
+      "type": "string",
+      "description": "L2 Regional Supervisor email"
+    },
+    "l2_approver_name": {
+      "type": "string",
+      "description": "L2 Regional Supervisor name"
+    },
+    "hq_pool_new_article": {
+      "type": "string",
+      "description": "HQ pool email for New Article requests (L3/L4)"
+    },
+    "hq_pool_movement": {
+      "type": "string",
+      "description": "HQ pool email for Movement Posting requests (L3/L4)"
+    },
+    "hq_pool_block": {
+      "type": "string",
+      "description": "HQ pool email for Block Article requests (L3/L4)"
+    },
+    "region": {
+      "type": "string",
+      "description": "Region label (e.g. North, South, East, West)"
+    },
+    "active": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "required": [
+    "plant_code"
+  ]
+}
