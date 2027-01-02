@@ -33,7 +33,6 @@ import EcomPriceUpdate from '@/pages/modules/EcomPriceUpdate';
 import EcomPromotion from '@/pages/modules/EcomPromotion';
 import PriceRequestDetail from '@/pages/PriceRequestDetail';
 import PromotionDetail from '@/pages/PromotionDetail';
-import CpiAdmin from '@/pages/admin/CpiAdmin';
 import EcomPriceRequestDetail from '@/pages/EcomPriceRequestDetail';
 import EcomPromotionDetail from '@/pages/EcomPromotionDetail';
 import FlowDocument from '@/pages/FlowDocument';
@@ -90,7 +89,6 @@ const AuthenticatedApp = () => {
           <Route path="/ecom-promotion/:id" element={<EcomPromotionDetail />} />
           <Route path="/admin/master-log" element={<MasterLog />} />
           <Route path="/admin/settings" element={<Settings />} />
-          <Route path="/admin/cpi" element={<CpiAdmin />} />
           <Route path="/admin/analytics" element={<Analytics />} />
           <Route path="/flow-document" element={<FlowDocument />} />
           <Route path="/value-document" element={<ValueDocument />} />

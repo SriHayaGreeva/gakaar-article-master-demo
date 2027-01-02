@@ -112,14 +112,14 @@ export default function StoreRoutingManager() {
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-2 mb-2">
             <Field label="L1 Area Manager Name" fkey="l1_approver_name" placeholder="John Smith" />
-            <Field label="L1 Area Manager Email" fkey="l1_approver_email" placeholder="area.mgr@co.za" />
+            <Field label="L1 Area Manager Email" fkey="l1_approver_email" placeholder="area.manager@example.test" />
             <Field label="L2 Regional Supervisor" fkey="l2_approver_name" placeholder="Jane Doe" />
-            <Field label="L2 Supervisor Email" fkey="l2_approver_email" placeholder="regional@co.za" />
+            <Field label="L2 Supervisor Email" fkey="l2_approver_email" placeholder="regional@example.test" />
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-2 mb-3">
-            <Field label="HQ Pool — New Article (L3/L4)" fkey="hq_pool_new_article" placeholder="hq.commercial@co.za" />
-            <Field label="HQ Pool — Movement Posting" fkey="hq_pool_movement" placeholder="hq.finance@co.za" />
-            <Field label="HQ Pool — Article Block" fkey="hq_pool_block" placeholder="hq.masterdata@co.za" />
+            <Field label="HQ Pool — New Article (L3/L4)" fkey="hq_pool_new_article" placeholder="hq.commercial@example.test" />
+            <Field label="HQ Pool — Movement Posting" fkey="hq_pool_movement" placeholder="hq.finance@example.test" />
+            <Field label="HQ Pool — Article Block" fkey="hq_pool_block" placeholder="hq.masterdata@example.test" />
           </div>
           <div className="flex gap-2">
             <Button size="sm" onClick={handleSubmit} disabled={!form.plant_code} className="gap-1">

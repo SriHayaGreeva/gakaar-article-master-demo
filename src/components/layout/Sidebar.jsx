@@ -18,7 +18,6 @@ import {
   Tag,
   ShoppingCart,
   Percent,
-  Plug,
   GitBranch,
   TrendingUp,
 } from "lucide-react";
@@ -44,7 +43,6 @@ const NAV_ITEMS = [
   { section: "Administration" },
   { path: "/admin/master-log", icon: Database, label: "Master Log" },
   { path: "/admin/analytics", icon: BarChart2, label: "Analytics" },
-  { path: "/admin/cpi", icon: Plug, label: "SAP CPI Integration" },
   { path: "/admin/settings", icon: Settings, label: "Admin Settings" },
   { path: "/flow-document", icon: GitBranch, label: "Flow Document" },
   { path: "/value-document", icon: TrendingUp, label: "Value Proposition" },
